@@ -4,7 +4,6 @@
 
 <div class="space-y-12">
 
-    {{-- TOP BAR --}}
     <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
 
         <div>
@@ -37,15 +36,12 @@
         </a>
     </div>
 
-    {{-- SUCCESS ALERT --}}
     @if(session('success'))
         <div class="bg-emerald-50 border border-emerald-200
                     text-emerald-700 px-6 py-4 rounded-2xl shadow-sm">
             {{ session('success') }}
         </div>
     @endif
-
-    {{-- PRODUCT GRID --}}
     <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-8">
 
         @forelse($products as $product)
@@ -55,16 +51,13 @@
                     shadow-lg hover:shadow-2xl
                     transition duration-300">
 
-            {{-- CARD GLOW --}}
             <div class="absolute inset-0 rounded-3xl
                         bg-gradient-to-br from-emerald-200/40 to-transparent
                         opacity-0 group-hover:opacity-100 transition">
             </div>
 
-            {{-- CARD CONTENT --}}
             <div class="relative p-6 space-y-6">
 
-                {{-- TYPE BADGE --}}
                 <div class="flex justify-between items-center">
                     <span class="px-4 py-1 rounded-full text-xs font-semibold
                         {{ $product->type === 'SS'
@@ -80,12 +73,10 @@
                     </span>
                 </div>
 
-                {{-- TITLE --}}
                 <h2 class="text-lg font-bold text-slate-900 leading-snug">
                     {{ $product->name }}
                 </h2>
 
-                {{-- STATS --}}
                 <div class="grid grid-cols-2 gap-4 text-sm">
 
                     <div class="bg-slate-50 rounded-xl p-4">
@@ -104,7 +95,6 @@
 
                 </div>
 
-                {{-- ACTIONS --}}
                 <div class="flex gap-3 pt-2">
 
                     <a href="{{ route('products.edit', $product->id) }}"

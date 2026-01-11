@@ -9,7 +9,6 @@ use Illuminate\Support\Facades\DB;
 
 class SalesDashboard extends Component
 {
-    /* ================= KPI ================= */
 
     public function getTotalRevenueProperty()
     {
@@ -30,8 +29,6 @@ class SalesDashboard extends Component
     {
         return Product::count();
     }
-
-    /* ================= RENDER ================= */
 
     public function render()
     {

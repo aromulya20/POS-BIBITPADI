@@ -18,32 +18,26 @@
 
 <div class="min-h-screen relative overflow-hidden">
 
-    {{-- 🌱 FULLSCREEN AGRIBUSINESS BACKGROUND --}}
     <div class="absolute inset-0 bg-gradient-to-br
                 from-emerald-600
                 via-lime-500
                 to-teal-600">
     </div>
 
-    {{-- 🌾 TEXTURE --}}
     <div class="absolute inset-0
         bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.18)_1px,transparent_0)]
         bg-[size:18px_18px]
         opacity-20">
     </div>
 
-    {{-- 🌿 BLEND --}}
     <div class="absolute inset-0 bg-white/65 backdrop-blur-[2px]"></div>
 
-    {{-- APP --}}
     <div class="relative z-10 min-h-screen flex flex-col">
 
-        {{-- NAVBAR --}}
         <div class="bg-white/80 backdrop-blur-md shadow-sm border-b border-white/30">
             @include('layouts.navigation')
         </div>
 
-        {{-- HEADER --}}
         @isset($header)
         <header class="px-6 py-6">
             <h1 class="text-3xl font-extrabold text-emerald-700 tracking-tight">
@@ -55,7 +49,6 @@
         </header>
         @endisset
 
-        {{-- MAIN FULL WIDTH --}}
         <main class="flex-1 px-6 pb-10">
 
             {{-- CONTENT --}}

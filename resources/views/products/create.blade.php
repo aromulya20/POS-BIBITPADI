@@ -4,7 +4,6 @@
 
 <div class="max-w-3xl mx-auto">
 
-    {{-- HEADER --}}
     <div class="mb-10">
         <h1 class="text-3xl font-extrabold text-emerald-700 tracking-tight">
             Tambah Produk Bibit
@@ -14,7 +13,6 @@
         </p>
     </div>
 
-    {{-- FORM CARD --}}
     <div class="bg-white/90 backdrop-blur-xl
                 border border-white/40
                 rounded-3xl shadow-2xl p-8">
@@ -22,7 +20,6 @@
         <form action="{{ route('products.store') }}" method="POST" class="space-y-8">
             @csrf
 
-            {{-- JENIS BIBIT --}}
             <div>
                 <label class="block text-sm font-semibold text-slate-700 mb-3">
                     Jenis Bibit
@@ -30,7 +27,6 @@
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 
-                    {{-- FS --}}
                     <label class="relative cursor-pointer">
                         <input type="radio" name="type" value="FS" class="peer hidden" required>
 
@@ -59,7 +55,6 @@
                         </div>
                     </label>
 
-                    {{-- SS --}}
                     <label class="relative cursor-pointer">
                         <input type="radio" name="type" value="SS" class="peer hidden">
 
@@ -91,7 +86,6 @@
                 </div>
             </div>
 
-            {{-- NAMA PRODUK --}}
             <div>
                 <label class="block text-sm font-semibold text-slate-700 mb-2">
                     Nama Produk
@@ -103,7 +97,6 @@
                               focus:border-emerald-500 transition">
             </div>
 
-            {{-- HARGA & STOK --}}
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
 
                 <div>
@@ -130,7 +123,6 @@
 
             </div>
 
-            {{-- ACTION --}}
             <div class="flex items-center justify-end gap-4 pt-6">
 
                 <a href="{{ route('products.index') }}"

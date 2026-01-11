@@ -16,7 +16,6 @@
                 <!-- MENU -->
                 <div class="hidden sm:flex items-center gap-10">
 
-                    {{-- Dashboard --}}
                     <x-nav-link
                         :href="route('admin.dashboard')"
                         :active="request()->routeIs('dashboard')"
@@ -33,7 +32,6 @@
                         Dashboard
                     </x-nav-link>
 
-                    {{-- Produk --}}
                     <x-nav-link
                         :href="route('products.index')"
                         :active="request()->routeIs('products.*')"
@@ -50,7 +48,6 @@
                         Produk
                     </x-nav-link>
 
-                    {{-- Penjualan --}}
                     <x-nav-link
                         :href="route('sales.index')"
                         :active="request()->routeIs('sales.*')"

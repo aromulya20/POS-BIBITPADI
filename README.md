@@ -9,8 +9,12 @@ transaksi penjualan, hingga dashboard analitik.
 ## 📌 Fitur Utama
 
 ### 🔐 Autentikasi
+- akses system 
+  email : admin@gmail.com
+  pass  : admin123
+  
 - Login & Logout pengguna
-- Hak akses **Admin** dan **Kasir**
+- Hak akses **Admin**
 
 ### 📦 Manajemen Produk
 - Tambah, ubah, hapus produk bibit padi
@@ -93,7 +97,6 @@ Melihat seluruh transaksi
 
 Analisis penjualan
 
-🧾 Kasir
 Membuat transaksi penjualan
 
 Melihat riwayat transaksi
@@ -111,7 +114,7 @@ Klik Tambah Produk
 Isi nama, harga, dan simpan
 
 💳 Membuat Transaksi
-Login sebagai Kasir/Admin
+Login sebagai Admin
 
 Masuk menu Transaksi
 

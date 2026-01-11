@@ -10,9 +10,6 @@ use Illuminate\Support\Facades\DB;
 
 class SaleController extends Controller
 {
-    /**
-     * HALAMAN POS
-     */
     public function create()
     {
         return view('sales.create', [
@@ -20,9 +17,6 @@ class SaleController extends Controller
         ]);
     }
 
-    /**
-     * SIMPAN TRANSAKSI
-     */
     public function store(Request $request)
     {
         $sale = DB::transaction(function () use ($request) {
@@ -57,13 +51,9 @@ class SaleController extends Controller
             return $sale;
         });
 
-        // ⬅️ LANGSUNG KE STRUK
         return redirect()->route('sales.show', $sale);
     }
 
-    /**
-     * DETAIL + CETAK STRUK
-     */
     public function show(Sale $sale)
     {
         $sale->load('items.product');

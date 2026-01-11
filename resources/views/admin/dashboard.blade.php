@@ -6,7 +6,6 @@
 
 <div class="space-y-20">
 
-{{-- ================= EXECUTIVE HEADER ================= --}}
 <section>
     <h1 class="text-4xl font-bold text-slate-900 tracking-tight">
         Dashboard Admin
@@ -17,8 +16,6 @@
     </p>
 </section>
 
-
-{{-- ================= KPI METRICS ================= --}}
 <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
 
 @php
@@ -49,11 +46,8 @@ $cards = [
 
 </section>
 
-
-{{-- ================= INSIGHT & ACTION ================= --}}
 <section class="grid grid-cols-1 lg:grid-cols-3 gap-8">
 
-{{-- INSIGHT --}}
 <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm lg:col-span-2">
     <h3 class="text-xl font-semibold text-slate-900 mb-4">
         Business Health Overview
@@ -66,7 +60,6 @@ $cards = [
     </ul>
 </div>
 
-{{-- CTA --}}
 <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-500 to-emerald-700
             p-8 text-white shadow-xl">
 
@@ -99,8 +92,6 @@ $cards = [
 
 </section>
 
-
-{{-- ================= RECENT ACTIVITY ================= --}}
 <section class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
 
     <div class="flex items-center justify-between mb-6">
